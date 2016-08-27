@@ -1,3 +1,3 @@
 Welcome to the ItemBank wiki!
 
-More info coming soon!
+Find the pages your looking for at the right of the page!
